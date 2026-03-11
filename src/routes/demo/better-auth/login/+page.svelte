@@ -9,11 +9,11 @@
 <form method="post" action="?/signInEmail" use:enhance>
 	<label>
 		Email
-		<input type="email" name="email" />
+		<input type="email" name="email" value="foo@example.com" />
 	</label>
 	<label>
 		Password
-		<input type="password" name="password" />
+		<input type="password" name="password" value="12345678" />
 	</label>
 	<label>
 		Name (for registration)

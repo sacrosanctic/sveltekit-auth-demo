@@ -1,3 +1,16 @@
+https://github.com/dreamsofcode-io/authly
+https://www.youtube.com/watch?v=dNY4FKXwTsM
+https://bsky.app/profile/attila226.bsky.social/post/3lxzwtyfhgs24
+https://github.com/sveltejs/kit/discussions/14177
+https://github.com/sveltejs/kit/issues/15151
+https://github.com/sveltejs/kit/issues/9530#issuecomment-3845345976
+https://discord.com/channels/457912077277855764/1481007776472764457
+
+better-auth: │
+│ - Run pnpm run auth:schema to generate the │
+│ auth schema │
+│ - Run pnpm run db:push to update your
+
 # sv
 
 Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
